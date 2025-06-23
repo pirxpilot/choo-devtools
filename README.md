@@ -12,11 +12,12 @@ in all browsers and Electron! :sparkles:
 
 ## Usage
 ```js
-var choo = require('choo')
+import choo from '@pirxpilot/choo'
+import devtools from '@pirxpilot/choo-devtools'
 
-var app = choo()
+const app = choo()
 if (process.env.NODE_ENV !== 'production') {
-  app.use(require('choo-devtools')())
+  app.use(devtools())
 }
 app.mount('body')
 ```
@@ -110,7 +111,7 @@ can show:
 [npm-url]: https://npmjs.org/package/@pirxpilot/choo-devtools
 
 [build-url]: https://github.com/pirxpilot/choo-devtools/actions/workflows/check.yaml
-[build-image]: https://img.shields.io/github/workflow/status/pirxpilot/choo-devtools/check
+[build-image]: https://img.shields.io/github/actions/workflow/status/pirxpilot/choo-devtools/check.yaml?branch=main
 
 [deps-image]: https://img.shields.io/librariesio/release/npm/@pirxpilot/choo-devtools
 [deps-url]: https://libraries.io/npm/@pirxpilot%2Fchoo-devtools

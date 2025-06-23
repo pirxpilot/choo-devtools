@@ -1,16 +1,14 @@
-const storage = require('./lib/storage');
-const logger = require('./lib/logger');
-const debug = require('./lib/debug');
-const copy = require('./lib/copy');
-const help = require('./lib/help');
-const perf = require('./lib/perf');
-const log = require('./lib/log');
-const getAllRoutes = require('@pirxpilot/wayfarer/get-all-routes');
-const nanobus = require('@pirxpilot/nanobus');
+import nanobus from '@pirxpilot/nanobus';
+import getAllRoutes from '@pirxpilot/wayfarer/get-all-routes';
+import copy from './lib/copy.js';
+import debug from './lib/debug.js';
+import help from './lib/help.js';
+import log from './lib/log.js';
+import logger from './lib/logger.js';
+import perf from './lib/perf.js';
+import storage from './lib/storage.js';
 
-module.exports = expose;
-
-function expose(opts = {}) {
+export default function expose(opts = {}) {
   store.storeName = 'choo-devtools';
   return store;
   function store(state, emitter, app) {
