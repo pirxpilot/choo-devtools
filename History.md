@@ -1,4 +1,11 @@
 
+2.0.0 / 2025-06-23
+==================
+
+ * add github actions config
+ * transition to ESM format
+ * use `biome` as a linter and formatter
+
 1.0.1 / 2022-06-30
 ==================
 
