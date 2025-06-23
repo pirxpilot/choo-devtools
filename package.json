@@ -1,15 +1,20 @@
 {
   "name": "@pirxpilot/choo-devtools",
   "description": "Console devtools for Choo",
-  "repository": "pirxpilot/choo-devtools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pirxpilot/choo-devtools.git"
+  },
   "version": "1.0.1",
+  "type": "module",
+  "exports": "./index.js",
   "scripts": {
-    "test": "standard"
+    "test": "make check"
   },
   "dependencies": {
     "@pirxpilot/choo-hooks": "^1.0.0",
     "@pirxpilot/nanoscheduler": "^1.0.0",
-    "@pirxpilot/wayfarer": "^1.0.0",
+    "@pirxpilot/wayfarer": "~2",
     "clone": "^2.1.2",
     "nanologger": "^2.0.0",
     "object-change-callsite": "^1.0.2",
@@ -19,9 +24,8 @@
     "state-copy": "^1.0.5"
   },
   "devDependencies": {
-    "@pirxpilot/choo": "^1.0.0",
-    "standard": "~17",
-    "tape": "~5"
+    "@biomejs/biome": "2.0.4",
+    "@pirxpilot/choo": "~2"
   },
   "browser": {
     "assert": "@pirxpilot/nanoassert"
@@ -30,6 +34,10 @@
     "choo",
     "expose",
     "window"
+  ],
+  "files": [
+    "index.js",
+    "lib"
   ],
   "license": "MIT"
 }
