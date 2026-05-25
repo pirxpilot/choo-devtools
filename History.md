@@ -1,4 +1,9 @@
 
+2.0.3 / 2026-05-25
+==================
+
+ * replace `object-change-callsite` with `@pirxpilot/object-change-callsite`
+
 2.0.2 / 2026-05-25
 ==================
 
