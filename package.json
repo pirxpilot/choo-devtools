@@ -12,23 +12,21 @@
     "test": "make check"
   },
   "dependencies": {
-    "@pirxpilot/choo-hooks": "^1.0.0",
-    "@pirxpilot/nanoscheduler": "^1.0.0",
+    "@pirxpilot/choo-hooks": "~2",
+    "@pirxpilot/nanoassert": "~2",
+    "@pirxpilot/nanoscheduler": "~2",
     "@pirxpilot/wayfarer": "~2",
     "clone": "^2.1.2",
     "nanologger": "^2.0.0",
     "object-change-callsite": "^1.0.2",
     "plucker": "0.0.0",
     "prettier-bytes": "^1.0.4",
-    "remove-array-items": "^2.0.0",
+    "remove-array-items": "~3",
     "state-copy": "^1.0.5"
   },
   "devDependencies": {
     "@biomejs/biome": "2.0.4",
     "@pirxpilot/choo": "~2"
-  },
-  "browser": {
-    "assert": "@pirxpilot/nanoassert"
   },
   "keywords": [
     "choo",
