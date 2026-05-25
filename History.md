@@ -1,4 +1,9 @@
 
+2.0.2 / 2026-05-25
+==================
+
+ * replace `nanologger` with `@pirxpilot/nanologger`
+
 2.0.1 / 2026-05-25
 ==================
 
