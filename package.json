@@ -5,7 +5,7 @@
     "type": "git",
     "url": "git+https://github.com/pirxpilot/choo-devtools.git"
   },
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "module",
   "exports": "./index.js",
   "scripts": {
